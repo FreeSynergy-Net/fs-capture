@@ -1,0 +1,51 @@
+# Blueprint of fs-capture (schema 2, ADR 0099). Data-only package: the screenshots, the rules for taking them and the command
+# `fs-capture` belong to the module capture (repo fs-module-capture); the forms description lies in forms/.
+schema = 2
+
+[program]
+name = "capture"
+version = "0.0.2"
+skeleton = "0.1.0"
+capability = "capture"
+categories = ["Utility", "Graphics"]
+# Standard icon name (freedesktop Icon Naming Specification); an own FreeSynergy icon does not exist yet.
+icon = "camera-photo"
+summary = { en = "Screenshots of windows", de = "Fensteraufnahmen" }
+description = { en = "Take screenshots of single windows and look through them as tiles. A whole screen only with explicit consent.", de = "Einzelne Fenster aufnehmen und die Aufnahmen als Kacheln durchsehen. Ein ganzer Bildschirm nur mit ausdrücklicher Zustimmung." }
+
+[contract]
+version = "0.1"
+id = "0xffed18388719fac1"
+provides = []
+
+[ci]
+release = "40314cf391dd9c1c17e26d39636242ae918e9731"
+
+# Art 1: the module capture (fs-module-capture) owns the screenshots and installs the command `fs-capture`.
+# The package built from this blueprint carries `Requires: fs-module-capture >= 0.0.1`. Neither tagged nor in the block catalog yet.
+[[module]]
+name = "capture"
+kind = "standard"
+version = "0.0.1"
+
+[[type]]
+name = "Capture"
+module = "capture"
+
+# `standard` is the `id` of the forms file.
+[[frontend]]
+standard = "capture-tiles"
+layout = "forms/captures.toml"
+covers = "all"
+
+[[help]]
+topic = "window"
+text = { en = "The usual way is to take one window. A window that covers the whole screen can still show other programs.", de = "Der übliche Weg ist die Aufnahme eines Fensters. Ein Fenster über den ganzen Bildschirm kann trotzdem andere Programme zeigen." }
+
+[[help]]
+topic = "full-screen"
+text = { en = "A whole screen shows every program, also private ones. It is taken only when you ask for it explicitly.", de = "Ein ganzer Bildschirm zeigt alle Programme, auch private. Er wird nur auf ausdrücklichen Wunsch aufgenommen." }
+
+[[help]]
+topic = "storage"
+text = { en = "Screenshots stay in a folder on this computer. Nothing is sent over the network.", de = "Die Aufnahmen bleiben in einem Ordner auf diesem Rechner. Nichts wird über das Netz gesendet." }

@@ -1,6 +1,16 @@
 # Changelog
 
-## Unreleased
+Version = tag.
+
+## 0.0.2
+
+### English
+- The program is a pure description now: blueprint, forms description (screenshots as tiles), help texts, settings declaration. All code, the command set and the module manifest moved to `fs-module-capture`. No working window with real data yet (see README). Not tagged. Written with the help of Claude Sonnet 5.5 (Anthropic).
+
+### Deutsch
+- Das Programm ist jetzt eine reine Beschreibung: Bauplan, forms-Beschreibung (Aufnahmen als Kacheln), Hilfetexte, Einstellungs-Erklärung. Aller Code, der Befehlssatz und das module-Manifest sind nach `fs-module-capture` gezogen. Noch kein arbeitendes Fenster mit echten Daten (siehe README). Nicht getaggt. Mit Hilfe von Claude Sonnet 5.5 (Anthropic).
+
+## Before 0.0.2 (code, never tagged)
 - Privacy: a whole screen (`shot --primary`, `shot --screen <id>`) is captured only with the explicit flag `--full-screen`.
   Without it: exit code 1, error `E_FULL_SCREEN_NOT_CONFIRMED` (why, and how: `shot --window` / `--title`), nothing captured.
   With it: warning on stderr. Library: new type `FullScreenConsent` (default `Denied`); `Session::add_screen` takes it
@@ -11,7 +21,7 @@
   the window list now says "no window manager / pure Wayland" when `_NET_CLIENT_LIST*` is missing.
 - `module.toml`: module manifest (offers, needs, command set `capture@0.1`, form `tiles@1`, data package).
 
-### Open (not decided in this repository)
+#### Open (not decided in this repository)
 - Name of the screenshot program (`captures`?) - user question 1, ENTSCHEID-form.md.
 - Frontend binding (frontend only selects forms the module offers) - user question 2.
 - Channels of the form `tiles@1`: the form catalog lives in fs-interfaces; until it defines them `module.toml` has no `map`.
