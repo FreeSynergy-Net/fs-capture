@@ -1,12 +1,12 @@
 # FreeSynergy Capture – data package
 
-fs-capture is a **data package**: it holds no program code. Screenshots, the permission rules and the command `fs-capture` belong to the module `capture` (repo `fs-module-capture`). The program is the description of how to show the screenshots.
+fs-capture is a **data package**: it holds no program code. The module `capture` (repo `fs-module-capture`) shows the screenshots; the separate package `fs-tool-capture` (new repo, binary `fs-tool-capture`) takes them. The program is the description of how to show the screenshots.
 
 - `scaffold.toml` – the blueprint: program `capture`, module `capture` (0.0.1), type `Capture`, one frontend, help texts in English and German.
 - `forms/` – the frontend as a forms description: the screenshots as tiles; see `forms/README.md`.
 - `catalog/settings.toml` – the program declares no settings.
 
-The package is one noarch RPM `fs-capture` (`fs-blueprint package rpm`, built by CI on a tag). It requires the host (`fs-starter`), `fs-module-capture` and `freesynergy-filesystem`. The command `fs-capture` comes with the module package, not with this one.
+The package is one noarch RPM `fs-capture` (`fs-blueprint package rpm`, built by CI on a tag). It requires the host (`fs-starter`), `fs-module-capture` and `freesynergy-filesystem`. The tool `fs-tool-capture` is a separate package; this program does not require it.
 
 ## State
 

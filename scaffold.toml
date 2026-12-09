@@ -1,5 +1,6 @@
-# Blueprint of fs-capture (schema 2, ADR 0099). Data-only package: the screenshots, the rules for taking them and the command
-# `fs-capture` belong to the module capture (repo fs-module-capture); the forms description lies in forms/.
+# Blueprint of fs-capture (schema 2, ADR 0099). Data-only package: the screenshots and the rules for showing them
+# belong to the module capture (repo fs-module-capture); taking them is done by the separate package `fs-tool-capture` (new repo, binary
+# `fs-tool-capture`), which this program does not require; the forms description lies in forms/.
 schema = 2
 
 [program]
@@ -21,7 +22,7 @@ provides = []
 [ci]
 release = "40314cf391dd9c1c17e26d39636242ae918e9731"
 
-# Art 1: the module capture (fs-module-capture) owns the screenshots and installs the command `fs-capture`.
+# Art 1: the module capture (fs-module-capture) shows the screenshots; the separate package `fs-tool-capture` (binary `fs-tool-capture`) takes them; this program does not require the tool.
 # The package built from this blueprint carries `Requires: fs-module-capture >= 0.0.1`. Neither tagged nor in the block catalog yet.
 [[module]]
 name = "capture"
