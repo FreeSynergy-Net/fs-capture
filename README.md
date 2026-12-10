@@ -6,11 +6,11 @@ fs-capture is a **data package**: it holds no program code. The module `capture`
 - `forms/` – the frontend as a forms description: the screenshots as tiles; see `forms/README.md`.
 - `catalog/settings.toml` – the program declares no settings.
 
-The package is one noarch RPM `fs-capture` (`fs-blueprint package rpm`, built by CI on a tag). It requires the host (`fs-starter`), `fs-module-capture` and `freesynergy-filesystem`. The tool `fs-tool-capture` is a separate package; this program does not require it.
+The package will be one noarch RPM `fs-capture` (`fs-blueprint package rpm`, built by CI on a tag). It requires the host (`fs-starter`), `fs-module-capture` and `freesynergy-filesystem`. The tool `fs-tool-capture` is a separate package; this program does not require it.
 
 ## State
 
-Not released, and **no working window yet**. With `--sample-data` the host can show the description with generated test records. With real data it cannot: the module has no service the host can talk to, so there is nothing to list and no command can be run from the window. The command line of the module works without this package. `fs-module-capture` is not released or tagged either, so this package cannot be installed yet. `fs-blueprint check` reports `capability-unknown` and `module-unknown` until `capture` is in its block catalog.
+Not released, and **no working window yet**. With `--sample-data` the host can show the description with generated test records. With real data it cannot: the module has no service the host can talk to, so there is nothing to list and no command can be run from the window. The command line of the module works without this package. `fs-module-capture` is released (tag v0.0.5, rpm and msi), so the module can be installed; this package still has no catalog entry (`fs-module-catalog` has none for capture) and is not tagged. `fs-blueprint check` reports `capability-unknown` and `module-unknown` until `capture` is in its block catalog.
 
 ## What moved
 

@@ -2,6 +2,14 @@
 
 Version = tag.
 
+## 0.0.3
+
+### English
+- Module pin follows the released `fs-module-capture` v0.0.5 (was 0.0.1); help topic `started-by-person` (a person starts every session, nothing is sent for you). Not tagged. Written with the help of Claude Sonnet 5.5 (Anthropic).
+
+### Deutsch
+- Modul-Pin folgt dem veröffentlichten `fs-module-capture` v0.0.5 (vorher 0.0.1); neues Hilfethema `started-by-person` (eine Person startet jede Sitzung, nichts wird für dich gesendet). Nicht getaggt. Mit Hilfe von Claude Sonnet 5.5 (Anthropic).
+
 ## 0.0.2
 
 ### English

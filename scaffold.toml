@@ -5,7 +5,7 @@ schema = 2
 
 [program]
 name = "capture"
-version = "0.0.2"
+version = "0.0.3"
 skeleton = "0.1.0"
 capability = "capture"
 categories = ["Utility", "Graphics"]
@@ -23,11 +23,11 @@ provides = []
 release = "40314cf391dd9c1c17e26d39636242ae918e9731"
 
 # Art 1: the module capture (fs-module-capture) shows the screenshots; the separate package `fs-tool-capture` (binary `fs-tool-capture`) takes them; this program does not require the tool.
-# The package built from this blueprint carries `Requires: fs-module-capture >= 0.0.1`. Neither tagged nor in the block catalog yet.
+# The package built from this blueprint carries `Requires: fs-module-capture >= 0.0.5`. Tagged v0.0.5 (rpm + msi released); not in the block catalog yet.
 [[module]]
 name = "capture"
 kind = "standard"
-version = "0.0.1"
+version = "0.0.5"
 
 [[type]]
 name = "Capture"
@@ -50,3 +50,7 @@ text = { en = "A whole screen shows every program, also private ones. It is take
 [[help]]
 topic = "storage"
 text = { en = "Screenshots stay in a folder on this computer. Nothing is sent over the network.", de = "Die Aufnahmen bleiben in einem Ordner auf diesem Rechner. Nichts wird über das Netz gesendet." }
+
+[[help]]
+topic = "started-by-person"
+text = { en = "A person starts every capture session. Nothing is started automatically in foreign programs, and nothing is ever sent for you: you decide what leaves this computer.", de = "Jede Aufnahmesitzung startet eine Person. In fremden Programmen wird nichts automatisch gestartet, und nichts wird für dich gesendet: du entscheidest, was diesen Rechner verlässt." }
