@@ -91,15 +91,15 @@ source = 1
 command = "capture.delete"
 confirm = "confirm"
 
-# Sample data for pictures and development (--sample-data), made by the generator of the host, never real screenshots.
+# Sample data for pictures and development (--sample-data), never real screenshots and never written out: the fixed captures of the sample of fs-forms-testdata (fixed source `capture.sample`, 8 captures). No count, no seed: the data are the same on every run.
 [sample]
-seed = 7
 anchor = { month = "2026-11", zone = "Europe/Berlin" }
 
 [[sample.set]]
 source = 1
 form = "tiles@^1.1.0"
 type = "Capture"
+fixed = "capture.sample"
 
 [[message]]
 elem = "message:capture-tiles-title/de"
