@@ -5,12 +5,13 @@ schema = 2
 
 [program]
 name = "capture"
-version = "0.0.3"
+version = "0.0.4"
 skeleton = "0.1.0"
 capability = "capture"
 categories = ["Utility", "Graphics"]
 # Standard icon name (freedesktop Icon Naming Specification); an own FreeSynergy icon does not exist yet.
 icon = "camera-photo"
+starter_min = "0.7.0"
 summary = { en = "Screenshots of windows", de = "Fensteraufnahmen" }
 description = { en = "Take screenshots of single windows and look through them as tiles. A whole screen only with explicit consent.", de = "Einzelne Fenster aufnehmen und die Aufnahmen als Kacheln durchsehen. Ein ganzer Bildschirm nur mit ausdrücklicher Zustimmung." }
 
