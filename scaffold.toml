@@ -21,7 +21,7 @@ id = "0xffed18388719fac1"
 provides = []
 
 [ci]
-release = "40314cf391dd9c1c17e26d39636242ae918e9731"
+release = "253316d31ba64570e8757fd240653cabd5f334a3"
 
 # Art 1: the module capture (fs-module-capture) shows the screenshots; the separate package `fs-tool-capture` (binary `fs-tool-capture`) takes them; this program does not require the tool.
 # The package built from this blueprint carries `Requires: fs-module-capture >= 0.0.5`. Tagged v0.0.5 (rpm + msi released); not in the block catalog yet.
