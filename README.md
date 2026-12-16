@@ -10,7 +10,7 @@ The package will be one noarch RPM `fs-capture` (`fs-blueprint package rpm`, bui
 
 ## State
 
-Not released, and **no working window yet**. With `--sample-data` the host can show the description with generated test records. With real data it cannot: the module has no service the host can talk to, so there is nothing to list and no command can be run from the window. The command line of the module works without this package. `fs-module-capture` is released (tag v0.0.5, rpm and msi), so the module can be installed; this package still has no catalog entry (`fs-module-catalog` has none for capture) and is not tagged. `fs-blueprint check` reports `capability-unknown` and `module-unknown` until `capture` is in its block catalog.
+Not released, and **no working window yet**. Checked only with sample data (capture.sample from forms v0.10.0) on fs-starter 0.7.0; not yet run against the installed capture module. With `--sample-data` the host can show the description with generated test records. With real data it cannot: the module has no service the host can talk to, so there is nothing to list and no command can be run from the window. The command line of the module works without this package. `fs-module-capture` is released (tag v0.0.5, rpm and msi), so the module can be installed; this package still has no catalog entry (`fs-module-catalog` has none for capture) and is not tagged. `fs-blueprint check` reports `capability-unknown` and `module-unknown` until `capture` is in its block catalog.
 
 ## What moved
 

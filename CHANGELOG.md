@@ -5,10 +5,10 @@ Version = tag.
 ## 0.0.4
 
 ### English
-- Working version, only lightly tested, may change. Pin-only release prep (description only): `scaffold.toml` `starter_min = "0.7.0"` (fs-starter v0.7.0); the sample data of `forms/captures.toml` come from the fixed source `capture.sample` (8 captures, `fs-forms-testdata`, form `tiles@^1.1.0`; no count, no seed). Not tagged. Written with the help of Claude Sonnet 5.5 (Anthropic).
+- Working version, only lightly tested, may change. Pin-only release prep (description only): `scaffold.toml` `starter_min = "0.7.0"` (fs-starter v0.7.0); the sample data of `forms/captures.toml` come from the fixed source `capture.sample` (8 captures, `fs-forms-testdata`, form `tiles@^1.1.0`; no count, no seed). Checked only with sample data (`capture.sample` from forms v0.10.0) on fs-starter 0.7.0; not yet run against the installed capture module. Written with the help of Claude Sonnet 5.5 (Anthropic).
 
 ### Deutsch
-- Arbeitsversion, nur leicht getestet, kann sich ändern. Nur Pins (nur Beschreibung): `scaffold.toml` `starter_min = "0.7.0"` (fs-starter v0.7.0); die Beispieldaten in `forms/captures.toml` kommen aus der festen Quelle `capture.sample` (8 Aufnahmen, `fs-forms-testdata`, Form `tiles@^1.1.0`; ohne count, ohne seed). Nicht getaggt. Mit Hilfe von Claude Sonnet 5.5 (Anthropic).
+- Arbeitsversion, nur leicht getestet, kann sich ändern. Nur Pins (nur Beschreibung): `scaffold.toml` `starter_min = "0.7.0"` (fs-starter v0.7.0); die Beispieldaten in `forms/captures.toml` kommen aus der festen Quelle `capture.sample` (8 Aufnahmen, `fs-forms-testdata`, Form `tiles@^1.1.0`; ohne count, ohne seed). Nur mit Beispieldaten geprüft (`capture.sample` aus forms v0.10.0) mit fs-starter 0.7.0; noch nicht gegen das installierte Modul capture gelaufen. Mit Hilfe von Claude Sonnet 5.5 (Anthropic).
 
 ## 0.0.3
 
