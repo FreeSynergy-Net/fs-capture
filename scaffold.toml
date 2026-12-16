@@ -5,7 +5,7 @@ schema = 2
 
 [program]
 name = "capture"
-version = "0.0.4"
+version = "0.0.5"
 skeleton = "0.1.0"
 capability = "capture"
 categories = ["Utility", "Graphics"]
