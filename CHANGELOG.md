@@ -5,10 +5,10 @@ Version = tag.
 ## 0.0.5
 
 ### English
-- Working version, only lightly tested, may change. Release fix only: `.github/workflows/release.yml` gains `permissions: actions: read`, which the reusable release workflow of the tool pin needs (the v0.0.4 release run failed at startup for this reason; v0.0.4 is not a usable release). Nothing else changed; checked as 0.0.4 (sample data only).
+- Working version, only lightly tested, may change. Release fix only: `.github/workflows/release.yml` gains `permissions: actions: read`, which the reusable release workflow of the tool pin needs (the v0.0.4 release run failed at startup for this reason; v0.0.4 is not a usable release). The caller also builds Windows now (`windows-targets: "x86_64"`, the rule that Windows is always on). Nothing else changed; checked as 0.0.4 (sample data only).
 
 ### Deutsch
-- Arbeitsversion, nur leicht getestet, kann sich ändern. Nur Korrektur der Veröffentlichung: `.github/workflows/release.yml` bekommt `permissions: actions: read`, das der wiederverwendbare Release-Workflow des Werkzeug-Pins braucht (der Lauf von v0.0.4 scheiterte deshalb beim Start; v0.0.4 ist keine brauchbare Fassung). Sonst nichts geändert; geprüft wie 0.0.4 (nur Beispieldaten).
+- Arbeitsversion, nur leicht getestet, kann sich ändern. Nur Korrektur der Veröffentlichung: `.github/workflows/release.yml` bekommt `permissions: actions: read`, das der wiederverwendbare Release-Workflow des Werkzeug-Pins braucht (der Lauf von v0.0.4 scheiterte deshalb beim Start; v0.0.4 ist keine brauchbare Fassung). Der Aufruf baut jetzt auch Windows (`windows-targets: "x86_64"`, die Regel, dass Windows immer an ist). Sonst nichts geändert; geprüft wie 0.0.4 (nur Beispieldaten).
 
 ## 0.0.4
 
