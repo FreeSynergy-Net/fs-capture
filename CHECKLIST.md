@@ -8,3 +8,5 @@ The program is a description over `fs-module-capture` (rule 12: no code here). O
 - [ ] Check the forms against the real block catalog (blocks of `forms/captures.toml`; the module capture is "not in the block catalog yet", scaffold.toml comment) and run `fs-starter --sample-data --picture` (owner: forms)
 - [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
 - [ ] Nothing is ever sent for the person (help topic `started-by-person`): when the share step of the chain (broadcast, messages) exists, it asks the person each time and checks the licence at share (cut MB-10).
+
+- [ ] Audit capture for the design rules (19.12.2026): every user-visible string a text object with all languages inside (7a.8, 7a.12), logic inside the object (tell, do not ask; 7a.3), actions as workflows. Released 0.0.5 as "working version, not tried"; nothing audited yet. Also re-check 0.0.5 against starter 0.13.0 by hand.
