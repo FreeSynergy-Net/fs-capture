@@ -8,3 +8,35 @@ The program is a description over `fs-module-capture` (rule 12: no code here). O
 - [ ] Check the forms against the real block catalog (blocks of `forms/captures.toml`; the module capture is "not in the block catalog yet", scaffold.toml comment) and run `fs-starter --sample-data --picture` (owner: forms)
 - [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
 - [ ] Nothing is ever sent for the person (help topic `started-by-person`): when the share step of the chain (broadcast, messages) exists, it asks the person each time and checks the licence at share (cut MB-10).
+- [ ] 21.12. "Programm angeben" button in capture · A button to name a program (a window or a web address), with a help text and a hint to create a new test user
+- [ ] 21.12. Ask the person before every share · Nothing is ever sent for the person; when the share step exists it asks each time and checks the licence at share time
+- [ ] 21.12. Browser build: xcap screen capture does not compile for wasm32 · Finding of the wasm32 probe
+- [ ] 21.12. Capture and catalog usable branches held · branches Repository channel-usable-r1 and Catalog catalog-usable-r1 wait for capture to be out
+- [ ] 21.12. Capture checklist text-object audit branch not landed · a design-rule audit branch (text objects, logic in object, workflows) for the capture checklist is pushed but not landed
+- [ ] 21.12. Capture command for before-and-after pairs · Add a pair command to the capture tool (reference picture beside our picture), and a crop command for cutting out a picture section.
+- [ ] 21.12. Capture command for one picture on Linux and Windows · One command should produce the picture for Linux and for the Windows latest runner.
+- [ ] 21.12. capture cut · fs-capture is old stock with code and an empty replaced_by; extract into fs-module-capture through the library move workflow before the help portal; capability object CaptureGrant; audio through the sound cut (cpal), Wayland capture through a thin adapter; work packages K0 to K11; questions on marking, remembering the permission and the system sound
+- [ ] 21.12. Capture description CI is green only in warn mode · the blueprint check reports 9 errors and 3 warnings in warn mode
+- [ ] 21.12. Capture on every platform option · Every program in all options: Linux x86_64 and aarch64, Windows, WASM (browser); card in the release tool checklist
+- [ ] 21.12. Capture program description, capture sample source · the capture sample source (capture.sample) is verified in the probe; the program description switch to that fixed source waits for the starter re-pin (started)
+- [ ] 21.12. Capture program finish · Fix the two lines of the contract range, pin the launcher like the tasks program, tag, install; works already on the 0.6 line
+- [ ] 21.12. Capture re-check on starter 0.11.0 · the capture data must be checked again on the new starter; capture module release also needs a purpose pin
+- [ ] 21.12. Capture sample not found by probe · The capture probe found no sample by name; the folder holds catalog and forms only
+- [ ] 21.12. Capture tool and library · Tool 0.0.4 and library 0.0.6; redaction, service tile and Wayland support still open (started)
+- [ ] 21.12. Check capture forms against the block catalog · Compare the forms of the program with the real block catalog and run the starter with sample data and picture
+- [ ] 21.12. Command file uses id instead of capability · The capture module's commands file uses the key "id" where all others use "capability"; the reader does not accept it as the same field
+- [ ] 21.12. Continuous capture source (picture stream through the portal and PipeWire) next to the single screen capture; the right is granted through the screen permit · Needed for live capture.
+- [ ] 21.12. Empty-state text while images are missing · Until the files adapter of the picture module exists, a picture shows without its image and the page says so; no placeholder may look like the image
+- [ ] 21.12. Foreign programs are captured only when a person starts it · Foreign programs are never started automatically; only our own programs capture automatically, and the result is never sent automatically
+- [ ] 21.12. German pictures for the capture program · not made
+- [ ] 21.12. Licence "own work" by default · A capture's licence is "own work" unless the person states otherwise; shown on the picture page, never decided by the program
+- [ ] 21.12. Local clones not checked for uncommitted work · git status of the local capture clones was not run; leftovers rule not closed
+- [ ] 21.12. Password-protected export later · A password can protect the exported archive later; it must be easy for the sender; the password covers the archive as a whole, the default stays a plain ZIP
+- [ ] 21.12. Picture page of a capture · Once the capture module writes pictures, add the picture module to the program manifest with its capability keys and a second page that opens the picture of a capture (name, image, licence)
+- [ ] 21.12. Program description must say the module installs no command · Fix the manifest and the readme so the screenshot tool is a separate package
+- [ ] 21.12. Program forms for the capture fill · List, detail, take, edit; sample pictures only of our own programs; whether two modules can share one fill is unknown
+- [ ] 21.12. Program repo still holds Rust code · The program repo has 20 .rs files and 3 Cargo.toml files, against the rule that programs hold no code; it is not listed as a legacy to replace
+- [ ] 21.12. Program steps P0 to P4 and checks not run · only the description was done; standards, data model, interface, dossier, frontend round and review were not run; no review of the head
+- [ ] 21.12. Real window data needs the module service (capture.list); host path not proven
+- [ ] 21.12. Rename fs-capture to fs-modules-capture · Rename the capture workflow and repo to the new module name, in the next wave (user question 18)
+- [ ] 21.12. Windows smoke test for capture · Confirm the release caller builds the x86_64 installer and the smoke test starts it on Windows
