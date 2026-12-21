@@ -13,7 +13,7 @@ categories = ["Utility", "Graphics"]
 icon = "camera-photo"
 starter_min = "0.7.0"
 summary = { en = "Screenshots of windows", de = "Fensteraufnahmen" }
-description = { en = "Take screenshots of single windows and look through them as tiles. A whole screen only with explicit consent.", de = "Einzelne Fenster aufnehmen und die Aufnahmen als Kacheln durchsehen. Ein ganzer Bildschirm nur mit ausdrücklicher Zustimmung." }
+description = { en = "Look through screenshots of single windows as tiles. Taking the screenshots is done by a separate tool, `fs-tool-capture`, which this program does not need. So far the window works only with generated test records, not with real screenshots.", de = "Sieh Aufnahmen einzelner Fenster als Kacheln durch. Die Aufnahmen selbst macht ein eigenes Werkzeug, `fs-tool-capture`, das dieses Programm nicht voraussetzt. Das Fenster arbeitet bisher nur mit erzeugten Testdaten, noch nicht mit echten Aufnahmen." }
 
 [contract]
 version = "0.1"
