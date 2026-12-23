@@ -48,3 +48,11 @@ The program is a description over `fs-module-capture` (rule 12: no code here). O
   - Redaction: addresses keep scheme, host and path, query and fragment dropped by default (kept parameters = a data list per site); no cookies, no headers; typed text and form values never kept; control labels go through the same redactor as the accessibility tree.
   - Replay: yes, as workflow data (§7a.15): each step is a capture module command (open address, follow a link by label, open a menu); the path records are the source, the workflow a projection of them, no second copy; replay only in the sealed run and only navigation steps; a step needing typing or submitting stops and asks the person. Main use: replay the reference path against OUR rebuilt program as a comparison test.
 - [ ] The program shows nothing today (21.12.2026): the host refuses the installed module (`module-too-old: no contract_version`, fs-module-capture catalog/commands.json lacks `contract_version`); fix in `fs-module-capture`, release, then check this program's window again (picture in `.scratch/c5/capture-look/`).
+
+## Cards from the old central list (audit 23.12.2026; triage by the owner)
+
+### Capture (08.12.)
+- [ ] Retire the fs-capture folder path in favour of capture.shot, with no new features there; keep the photo session folder and ZIP export for the person built on it.
+
+### Capture program track (23.12.)
+- [ ] Build program fs-capture with zero own code: fill the manager template (list, take, edit scopes), manifest, texts, icon and own sample pictures.
