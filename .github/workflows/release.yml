@@ -11,7 +11,7 @@ permissions:
   packages: write
 jobs:
   release:
-    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@253316d31ba64570e8757fd240653cabd5f334a3
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@2ff17c21adf354ac23662e4b6a489804379263de
     with:
       kind: data
       name: fs-capture
