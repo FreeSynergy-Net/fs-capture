@@ -12,3 +12,5 @@ The program is a description over `fs-module-capture` (rule 12: no code here). O
 - [ ] Real window data needs the module service (`capture.list`); the host path is not proven: evidence run with a set-up person (plan item CP-3).
 - [ ] German pictures of the program are not made.
 - [ ] Build the program with zero own code on the manager template: list, take and edit scopes, manifest, texts, icon and its own sample pictures (plan item CP-12).
+- [ ] Naming: the program stays `fs-capture` and the module is `fs-module-capture`; a rename of the program (an earlier proposal was `fs-modules-capture`) waits for the user's answer to that naming question. Until then no rename.
+- [ ] The program steps (standards, data model, interface, dossier, frontend round, review of the head) were not run for this description; run them when the description is rebuilt on the manager template (see the card above).
