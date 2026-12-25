@@ -1,0 +1,19 @@
+# Words of the capture program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+# The empty-view reasons are separate keys, one title and one text each: capture-empty-<reason>-title / -text.
+capture-tiles-title = FreeSynergy Capture
+menu-capture = Capture
+menu-shot = Capture a window
+menu-zip = Save as ZIP
+menu-view = View
+view-tiles = Tiles
+capture-delete = Delete
+capture-empty-title = No screenshots yet
+capture-empty-text = Capture a window and it appears here.
+capture-empty-none-yet-title = Nothing taken yet
+capture-empty-none-yet-text = You have not taken a screenshot yet. Open the Capture menu, choose Capture a window and pick one window. The first picture appears here.
+capture-empty-folder-missing-title = The screenshot folder is not there yet
+capture-empty-folder-missing-text = The screenshots are kept in a folder on this computer. That folder does not exist yet or cannot be reached right now, so nothing can be shown.
+capture-empty-module-not-connected-title = The capture module is not connected yet
+capture-empty-module-not-connected-text = The capture module must be installed and running. Until then nothing is shown here.
+capture-empty-files-not-connected-title = Pictures are shown without their image
+capture-empty-files-not-connected-text = The files of the picture module are not connected yet. A picture is listed without its image; the image itself is not shown.

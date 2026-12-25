@@ -2,7 +2,7 @@
 
 The program is a description over `fs-module-capture` (rule 12: no code here). Open items of THIS repo only; cards that change the module, the tool or the picture module live in their own CHECKLISTs.
 
-- [ ] Texts: empty-view reasons and help topics as text objects, English and German, by name (plan item CP-10): every shown word is a key in `texts/en.mf2` and `texts/de.mf2`, `forms/captures.toml` holds keys only, no inline `[[message]]`.
+- [ ] Wire the empty-view reasons to their cause when the form language can select a text by cause: `forms/captures.toml` has one `empty-state` place (reason "none yet", keys `capture-empty-title`/`-text`); the keys of the other reasons (`capture-empty-none-yet`, `-folder-missing`, `-module-not-connected`, `-files-not-connected`, each `-title`/`-text`) exist in `texts/en.mf2` and `texts/de.mf2` but no place shows them yet.
 - [ ] Until the files adapter of the picture module exists (`FilesNotConnected`), a picture shows without its image: say so in the empty-state text, never draw a placeholder as if it were the image.
 - [ ] Check the forms against the real block catalog (the blocks of `forms/captures.toml`; the module capture is "not in the block catalog yet", see the comment in `scaffold.toml`) and run `fs-starter --sample-data --picture`.
 - [ ] Program forms for the capture fill: list, detail, take, edit; sample pictures only of our own programs; whether two modules can share one fill is unknown.

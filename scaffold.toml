@@ -55,3 +55,11 @@ text = { en = "Screenshots stay in a folder on this computer. Nothing is sent ov
 [[help]]
 topic = "started-by-person"
 text = { en = "A person starts every capture session. Nothing is started automatically in foreign programs, and nothing is ever sent for you: you decide what leaves this computer.", de = "Jede Aufnahmesitzung startet eine Person. In fremden Programmen wird nichts automatisch gestartet, und nichts wird für dich gesendet: du entscheidest, was diesen Rechner verlässt." }
+
+[[help]]
+topic = "first-picture"
+text = { en = "To take your first picture, open the Capture menu and choose Capture a window, then pick one window. The picture appears here as a tile.", de = "Für die erste Aufnahme öffnest du das Menü Aufnahme und wählst Fenster aufnehmen, dann suchst du ein Fenster aus. Die Aufnahme erscheint hier als Kachel." }
+
+[[help]]
+topic = "where-pictures-live"
+text = { en = "The pictures live in a folder on this computer. Nothing is sent over the network.", de = "Die Aufnahmen liegen in einem Ordner auf diesem Rechner. Nichts wird über das Netz gesendet." }

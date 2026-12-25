@@ -1,0 +1,19 @@
+# Wörter des Programms Aufnahme (Unicode MessageFormat 2), ein Eintrag je Schlüssel aus forms/. Quelle der Wahrheit.
+# Die Gründe für die leere Ansicht sind eigene Schlüssel mit je einem Titel und einem Text: capture-empty-<Grund>-title / -text.
+capture-tiles-title = FreeSynergy Aufnahmen
+menu-capture = Aufnahme
+menu-shot = Fenster aufnehmen
+menu-zip = Als ZIP speichern
+menu-view = Ansicht
+view-tiles = Kacheln
+capture-delete = Löschen
+capture-empty-title = Noch keine Aufnahmen
+capture-empty-text = Nimm ein Fenster auf, dann erscheint es hier.
+capture-empty-none-yet-title = Noch nichts aufgenommen
+capture-empty-none-yet-text = Du hast noch keine Aufnahme gemacht. Öffne das Menü Aufnahme, wähle Fenster aufnehmen und suche ein Fenster aus. Die erste Aufnahme erscheint hier.
+capture-empty-folder-missing-title = Der Ordner mit den Aufnahmen ist noch nicht da
+capture-empty-folder-missing-text = Die Aufnahmen liegen in einem Ordner auf diesem Rechner. Dieser Ordner existiert noch nicht oder ist gerade nicht erreichbar, darum kann nichts gezeigt werden.
+capture-empty-module-not-connected-title = Das module für Aufnahmen ist noch nicht verbunden
+capture-empty-module-not-connected-text = Das module für Aufnahmen muss installiert sein und laufen. Bis dahin wird hier nichts gezeigt.
+capture-empty-files-not-connected-title = Aufnahmen werden ohne ihr Bild gezeigt
+capture-empty-files-not-connected-text = Die Dateien vom module für Bilder sind noch nicht verbunden. Eine Aufnahme steht in der Liste ohne ihr Bild; das Bild selbst wird nicht gezeigt.
